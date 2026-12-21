@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xiaofan Xia (夏小凡) – University of Toronto</title>
   <link rel="canonical" href="https://lkbewithsun.github.io/">
+  <link rel="alternate" hreflang="en" href="https://lkbewithsun.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://lkbewithsun.github.io/zh/">
   <meta name="description" content="Xiaofan Xia, PhD student in Statistical Sciences at the University of Toronto. Imitation and reinforcement learning, diffusion models, and AI for science.">
   <meta name="author" content="Xiaofan Xia">
   <meta property="og:title" content="Xiaofan Xia (夏小凡) – University of Toronto">
@@ -36,20 +38,24 @@
 <header class="masthead">
   <div class="masthead-inner">
     <a class="site-title" href="./">Xiaofan Xia</a>
-    <nav>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#news">News</a>
       <a href="#publications">Publications</a>
-      <!-- Hidden until filled in:
-      <a class="optional" href="#off-the-clock">Off the Clock</a>
+      <a href="#education">Education</a>
+      <a href="#off-the-clock">Off the Clock</a>
+      <!-- Hidden until the CV exists:
       <a href="files/Xiaofan_Xia_CV.pdf">CV</a>
       -->
+      <a class="lang" href="zh/" hreflang="zh-CN" lang="zh-CN">中文</a>
     </nav>
   </div>
 </header>
 
 <div class="layout">
   <aside class="sidebar">
-    <!-- Photo: <img class="avatar" src="images/photo.jpg" alt="Xiaofan Xia"> -->
-    <div class="avatar placeholder" aria-hidden="true">XX</div>
+    <img class="avatar" src="images/photo.jpg" alt="Xiaofan Xia" width="170" height="170">
     <h1>Xiaofan Xia<span class="zh">夏小凡</span></h1>
     <p class="bio">PhD Student, Statistics<br>University of Toronto</p>
     <ul class="profile-links">
@@ -74,11 +80,11 @@
         University of Science and Technology of China (USTC).
       </p>
       <p>
-        I work on machine learning for sequential decision-making and generation,
-        especially where small errors compound over time. I combine statistical
-        learning theory with algorithms that work in practice, and many of my problems
-        come from science and engineering: stabilizing plasmas for nuclear fusion,
-        and guiding diffusion models toward desired properties.
+        I am broadly interested in machine learning theory and AI for science.
+        My recent work follows two threads: learning-based modeling and control of
+        physical systems, with a particular focus on plasma physics and nuclear fusion;
+        and the theoretical foundations and scientific applications of diffusion models.
+        Across both, I enjoy problems where rigorous theory leads to better algorithms.
       </p>
       <p class="callout">
         I am looking for <strong>research internships starting May 2027</strong>
@@ -86,23 +92,22 @@
       </p>
     </section>
 
-    <section>
+    <section id="research">
       <h2>Research Interests</h2>
       <ul class="topics">
-        <li><strong>Imitation and reinforcement learning for control.</strong>
-          Learning feedback controllers from partial observations; why offline behavior
-          cloning compounds errors in closed loop, and how online (DAgger-style) learning fixes it.</li>
+        <li><strong>AI for physical systems.</strong>
+          Learning-based modeling and control of plasmas for nuclear fusion;
+          imitation and reinforcement learning with partial observations.</li>
         <li><strong>Diffusion models.</strong>
-          Training guidance and value functions with temporal-difference learning, for
-          reward-guided generation of images, text and molecules.</li>
-        <li><strong>AI for science.</strong>
-          Plasma control for nuclear fusion (Vlasov–Poisson systems) and molecular design.</li>
-        <li><strong>Statistical learning theory.</strong>
-          Finite-sample guarantees for learning algorithms and stochastic optimization.</li>
+          Theory of guidance and fine-tuning; temporal-difference methods;
+          applications to molecules and other scientific data.</li>
+        <li><strong>Machine learning theory.</strong>
+          Finite-sample guarantees, error propagation in sequential learning,
+          and stochastic optimization.</li>
       </ul>
     </section>
 
-    <section>
+    <section id="news">
       <h2>News</h2>
       <ul class="news">
         <li><time>Dec 2026</time><span><em>Temporal-Difference Guidance for Diffusion Models</em> is accepted to <strong>ICLR 2027</strong>.</span></li>
@@ -115,9 +120,6 @@
       <h2>Publications</h2>
 
       <article class="pub">
-        <div class="pub-thumb">
-          <img src="images/td_guidance.jpg" alt="Class-guided samples: unguided, direct regression guidance, and TD guidance" loading="lazy">
-        </div>
         <div class="pub-body">
           <p class="pub-title">Temporal-Difference Guidance for Diffusion Models</p>
           <p class="pub-authors"><span class="me">Xiaofan Xia</span>, Dhruvesh Patel, Tim G. J. Rudner, Wenlong Mou</p>
@@ -134,9 +136,6 @@
       </article>
 
       <article class="pub">
-        <div class="pub-thumb">
-          <img src="images/plasma_il.jpg" alt="Plasma phase space under behavior cloning versus DAgger control" loading="lazy">
-        </div>
         <div class="pub-body">
           <p class="pub-title">Online Imitation Learning for Stabilizing Vlasov–Poisson Plasmas</p>
           <p class="pub-authors"><span class="me">Xiaofan Xia</span>, Qin Li, Wenlong Mou</p>
@@ -153,7 +152,7 @@
 
       <h2>Preprints</h2>
 
-      <article class="pub text-only">
+      <article class="pub">
         <div class="pub-body">
           <p class="pub-title">Provable Imitation Learning for Control of Instability in Partially-Observed Vlasov–Poisson Equations</p>
           <p class="pub-authors"><span class="me">Xiaofan Xia</span>, Qin Li, Wenlong Mou</p>
@@ -161,17 +160,6 @@
           <p class="pub-links"><a href="https://arxiv.org/abs/2605.05081">arXiv</a></p>
           <p class="tldr">Turns a full-state expert controller into a feedback policy that uses only a few macroscopic
             sensors, with closed-loop stability guarantees.</p>
-        </div>
-      </article>
-
-      <!-- Update the status and add a link when it is posted -->
-      <article class="pub text-only">
-        <div class="pub-body">
-          <p class="pub-title">Bridging Constrained Stochastic Optimization and Statistical Learning</p>
-          <p class="pub-authors"><span class="me">Xiaofan Xia</span>, Wenlong Mou</p>
-          <p class="pub-venue">Manuscript in preparation</p>
-          <p class="tldr">Projected SVRG adapts to the metric entropy of the constraint set and can match the statistical
-            rate of the M-estimator, improving on projected SGD in sample efficiency.</p>
         </div>
       </article>
     </section>
@@ -191,14 +179,18 @@
       </ul>
     </section>
 
-    <!-- Off the Clock (games and in-game achievements), hidden until filled in:
     <section id="off-the-clock">
       <h2>Off the Clock</h2>
+      <p>Outside research, I enjoy working out team builds and strategies for the hardest end-game challenges in games.</p>
       <ul class="topics">
-        <li>（待补充：游戏和游戏里的成就）</li>
+        <li><strong>Honor of Kings (王者荣耀).</strong>
+          Peak Tournament rating 2013 in Season S45 (Sep–Dec 2026), top 4% on the farm-lane leaderboard.</li>
+        <li><strong>Genshin Impact (原神).</strong>
+          Regularly clear Stygian Onslaught at its highest difficulty (Dire), with a best time of 143 seconds across all three bosses.</li>
+        <li><strong>Honkai: Star Rail (崩坏：星穹铁道).</strong>
+          Full-star clear of Anomaly Arbitration at the highest difficulty, finishing every stage within the first cycle.</li>
       </ul>
     </section>
-    -->
 
     <footer>Last updated December 2026.</footer>
   </main>
